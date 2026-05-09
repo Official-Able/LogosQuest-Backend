@@ -1,0 +1,26 @@
+gitignore
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Build & Dependencies
+build/
+bin/
+out/
+target/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.class
+
+# Environment & Secrets
+.env
+*.log
+local.properties
+secrets.xml
+
+# System files
+.DS_Store
+Thumbs.db
